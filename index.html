@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Layout with Flexbox & Grid</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>ElitSolut</h1>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#news">News</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Welcome to the Future of Web Design</h2>
+      <p>Built with Flexbox, Grid, and Responsive Design principles for all devices.</p>
+      <a href="#services" class="btn">Explore Services</a>
+    </div>
+  </section>
+
+  <!-- Grid Layout: Sidebar + Main -->
+  <main class="grid-layout">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <!-- News -->
+      <section id="news">
+        <h2>Latest News</h2>
+        <ul>
+          <li>🌟 New features launched</li>
+          <li>📱 Mobile-first design update</li>
+          <li>🚀 Faster performance improvements</li>
+          <li>🎨 Fresh UI templates added</li>
+          <li>🔒 Security updates released</li>
+        </ul>
+      </section>
+
+      <!-- Resources -->
+      <section>
+        <h2>Resources</h2>
+        <ul>
+          <li><a href="#">📘 Documentation</a></li>
+          <li><a href="#">🎥 Video Tutorials</a></li>
+          <li><a href="#">💬 Community Forum</a></li>
+          <li><a href="#">🛠️ Tools & Templates</a></li>
+        </ul>
+      </section>
+
+      <!-- Quick Links -->
+      <section>
+        <h2>Quick Links</h2>
+        <ul>
+          <li><a href="#about">Learn About Us</a></li>
+          <li><a href="#services">View Services</a></li>
+          <li><a href="#contact">Get in Touch</a></li>
+        </ul>
+      </section>
+
+      <!-- Newsletter -->
+      <section class="newsletter">
+        <h2>Stay Updated</h2>
+        <p>Subscribe to our newsletter for the latest updates.</p>
+        <form>
+          <input type="email" placeholder="Enter your email" required>
+          <button type="submit">Subscribe</button>
+        </form>
+      </section>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="content">
+      <!-- About -->
+      <section id="about">
+        <h2>About Us</h2>
+        <p>
+          At <strong>ElitSolut</strong>, we believe that every great idea deserves
+          a beautiful online presence. Our mission is to design and build websites that are not only
+          visually appealing but also fast, responsive, and user-friendly across all devices.
+        </p>
+        <p>
+          With a focus on modern web technologies like <em>Flexbox</em> and <em>CSS Grid</em>, 
+          we deliver solutions that combine creativity with functionality. Whether you're a business, 
+          a startup, or an individual, we help bring your vision to life with precision and style.
+        </p>
+        <p>
+          Our team is passionate about innovation, problem-solving, and pushing the limits of 
+          what’s possible on the web — ensuring your digital presence stands out in a crowded online world.
+        </p>
+      </section>
+
+    <section id="services">
+  <h2>Our Services</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Web Design</h3>
+      <p>Creating visually appealing and user-friendly websites that engage visitors and boost conversions.</p>
+    </div>
+    <div class="card">
+      <h3>Development</h3>
+      <p>Building fast, responsive, and secure websites with modern technologies for all devices.</p>
+    </div>
+    <div class="card">
+      <h3>SEO Optimization</h3>
+      <p>Improving your site’s search engine rankings to increase visibility and drive organic traffic.</p>
+    </div>
+    <div class="card">
+      <h3>Digital Marketing</h3>
+      <p>Enhancing your online presence through social media, content marketing, and targeted campaigns.</p>
+    </div>
+    <div class="card">
+      <h3>Copywriting</h3>
+      <p>Crafting persuasive and engaging content that communicates your brand message effectively.</p>
+    </div>
+  </div>
+</section>
+
+      
+  </main>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form class="contact-form">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" placeholder="Write your message" required></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 My Responsive Webpage. All rights reserved.</p>
+  </footer>
+</body>
+</html>
